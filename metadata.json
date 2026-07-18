@@ -1,0 +1,6 @@
+{
+  "name": "Mangalmurti Aircon",
+  "description": "Complete AC Solutions Under One Roof. Premium booking, tracking and admin dashboard for MANGALMURTI AIRCON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
